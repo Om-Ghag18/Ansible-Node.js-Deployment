@@ -55,8 +55,8 @@ AWS
 
 * Create an inventory file:
 
-[ec2_server]
-<EC2_PUBLIC_IP> ansible_user=ubuntu ansible_ssh_private_key_file=~/AWS-key.pem ansible_ssh_common_args='-o StrictHostKeyChecking=no'
+* [ec2_server]
+  <EC2_PUBLIC_IP> ansible_user=ubuntu ansible_ssh_private_key_file=~/AWS-key.pem ansible_ssh_common_args='-o StrictHostKeyChecking=no'
 
 
 Replace:
@@ -73,7 +73,7 @@ ansible-playbook -i inventory ansible.yml
 
 📜 Playbook Overview (ansible.yml)
 
-*The playbook performs:
+* The playbook performs:
 
 1. Updates apt cache
 
@@ -91,5 +91,5 @@ ansible-playbook -i inventory ansible.yml
 
 8. Starts the application via nohup
 
+9. Verifies Node.js process is running
 
-Verifies Node.js process is running
